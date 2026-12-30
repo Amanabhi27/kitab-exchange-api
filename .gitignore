@@ -1,0 +1,22 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+ 
+# Virtual environments
+venv/
+.venv/
+ 
+# Environment variables and secrets
+.env
+ 
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+ 
+# System files
+.DS_Store
+ 
+# Testing cache
+.pytest_cache/
